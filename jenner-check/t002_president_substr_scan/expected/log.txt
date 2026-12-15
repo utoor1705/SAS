@@ -1,0 +1,53 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data Cache;
+5           infile datalines dlm='09'x;
+6           input FullName: $22.
+7                 City: $19.
+8                 State: $20.
+9                 ASP
+10                DOB: mmddyy10.
+11                Term
+12                Votes comma10.
+13                PercVote: PERCENT8.2;
+14
+15                DOBC = DOB ;
+16                DOBC_D = substr(put(DOBC, date10.), 1, 3);
+17                DOBC_M = substr(put(DOBC, date10.), 4, 3);
+18                DOBC_Y = substr(put(DOBC, date10.), 7, 4);
+19
+20                DOBC2 = DOB;
+21                DOBC2_D = SCAN(put(DOBC2, ddmmyy10.), 1, '/');
+22                DOBC2_M = SCAN(put(DOBC2, ddmmyy10.), 2, '/');
+23                DOBC2_Y = SCAN(put(DOBC2, ddmmyy10.), 3, '/');
+24
+25          format DOB mmddyy10. Votes comma10. PercVote PERCENT8.2 DOBC date10. DOBC2 ddmmyy10.;
+26         datalines;
+33         ;
+34         run;
+
+NOTE: The data set WORK.CACHE has 6 observations and 16 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+35
+36         /*** Substr & Scan function ***/
+37         /* In the case of Substr, we observe that it takes away a certain part of the character and extracts it for us as output. E.g, when I was doing DOBC_D, I extract Day by signally position or coloum 1 and 2 movement. Hence, I was able to extract what I required.
+38         /* In the case of Scan, we observe that it utilizes delimiter to commit the same function as substr, that is extrating a certain part of the observation. I worked here with "/" delimiter. Without a delimiter, where there is no space between date values, it would be impossible to utilize this function.*/
+39         /* To conclude, I would prefer Substr as compared to Scan because it can be utilized in almost all ways, unlike Scan. Both of them do the same function, but one does it with position and movement, while the other does it with delimiter. But delimiter, though it makes it easy, is its biggest weakness as well. */
+40
+41
+42         proc print data = Cache (Obs = 10);
+43         Title "United States Presidential Data";
+44         run;
+
+NOTE: There were 6 observations read from the data set WORK.CACHE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

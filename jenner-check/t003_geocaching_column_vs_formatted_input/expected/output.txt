@@ -1,0 +1,27 @@
+                                                   The Jenner System              07:22 Tuesday, December 15, 2026     1
+
+                                                          Long     Long     Lat
+                               Obs    Name                 Deg      Min     Deg    LatMin
+
+                                1     Hidden Falls         45     123456     12    654321
+                                2     Old Mill Cache       46      12345     11    765432
+                                3     Lighthouse Point     44     987654     13    123450
+
+
+                                                   The Jenner System              07:22 Tuesday, December 15, 2026     2
+
+                                                         Long               Lat
+                              Obs    Name                 Deg    LongMin    Deg     LatMin
+
+                               1     Hidden Falls         45     12.3456     12    6.54321
+                               2     Old Mill Cache       46      1.2345     11    7.65432
+                               3     Lighthouse Point     44     98.7654     13    1.23450
+
+
+                                               Simple Reportof Geocaching         07:22 Tuesday, December 15, 2026     3
+
+                                                  Longitude  Longitude  Latitude_  Latitude_
+                            Cache_name             _degrees   _minutes    degrees    minutes
+                            Hidden Falls                 45    12.3456         12    6.54321
+                            Old Mill Cache               46     1.2345         11    7.65432
+                            Lighthouse Point             44    98.7654         13     1.2345

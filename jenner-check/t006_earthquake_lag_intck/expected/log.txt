@@ -1,0 +1,42 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data Data_set;
+5          	infile datalines;
+6          	input @1 DateOfQuake yymmdd8.                        /* Format utilized */
+7                 @10 Time time8.                                   /* Format utilized */
+8                 @20 v3 $6.                                        /* To make things easier, variables are utilized this way */
+9                 @27 v4 $7.
+10                @36 v5 $4.
+11                @41 v6 $5.
+12                @47 v7 $1.
+13                @50 Locations & $28.;
+14
+15
+16         	   Prev_date=lag(DateOfQuake);                         /*Lag rule utilized */
+17         	   Years=intck('year', Prev_date, DateOfQuake, 'continuous' );       /*I calculated for years, months and days since I had no instruction which to get */
+18         	   Months=intck('month', Prev_date, DateOfQuake , 'continuous');
+19         	   Day=intck('day', Prev_date, DateOfQuake, 'continuous');
+20
+21         	   format DateOfQuake Prev_date yymmdd8. Time time8.;                 /*Formatting*/
+22         datalines;
+27         ;
+28         run;
+
+NOTE: The data set WORK.DATA_SET has 4 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+29
+30         proc print data=Data_set (Obs=10);
+31         run;
+
+NOTE: There were 4 observations read from the data set WORK.DATA_SET.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

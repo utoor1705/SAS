@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_earthquake_lag_intck",
+  "source_file": "Program4.sas",
+  "source_blob_sha": "aea4404329a4308880263533a8b6995e302b0274",
+  "source_commit": "caf6ff76f160eba2f5abd8d82aa1843ea1209e0b",
+  "notes": "Earthquake fixed-column input with LAG and INTCK; infile replaced by 4 inline rows."
+}

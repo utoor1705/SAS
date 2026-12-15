@@ -1,0 +1,10 @@
+                                                   The Jenner System              07:22 Tuesday, December 15, 2026     1
+
+         DateOf                                                                           Prev_
+ Obs      Quake       Time   v3       v4        v5    v6    v7   Locations                 date   Years   Months   Day
+
+  1    99-01-05   12:34:56   ABC123   1234567   1.1   2.2   X    Southern California          .     .        .       .
+  2    99-03-17    3:10:00   DEF456   7654321   3.4   5.5   Y    Northern Chile        99-01-05     0        2      71
+  3    00-07-21   23:59:59   GHI789   1112223   2.2   7.7   Z    Central Italy         99-03-17     1       16     492
+  4    01-02-28    6:00:30   JKL012   4445556   9.9   8.8   W    Hokkaido Japan        00-07-21     0        7     222
+

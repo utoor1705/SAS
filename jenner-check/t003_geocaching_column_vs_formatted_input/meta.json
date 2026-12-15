@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_geocaching_column_vs_formatted_input",
+  "source_file": "Program6.sas",
+  "source_blob_sha": "49c1164b8179b699bc4b21af62285b40e66f4e58",
+  "source_commit": "caf6ff76f160eba2f5abd8d82aa1843ea1209e0b",
+  "notes": "Column input vs formatted input of geocaching data + PROC PRINT/PROC REPORT; infile replaced by 3 inline rows."
+}

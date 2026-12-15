@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_sleep_missing_codes_brain_body",
+  "source_file": "Program3.sas",
+  "source_blob_sha": "a568920112a5a985ac2fbbd532fa90ba19ce322a",
+  "source_commit": "caf6ff76f160eba2f5abd8d82aa1843ea1209e0b",
+  "notes": "Sleep data missing-code (-999) cleanup, brain/body ratio, PROC MEANS; infile replaced by 4 inline rows."
+}

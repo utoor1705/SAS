@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_president_substr_scan",
+  "source_file": "Program5.sas",
+  "source_blob_sha": "c7ec90fb2d5cff634efbabd7dd9313caa69b20b6",
+  "source_commit": "caf6ff76f160eba2f5abd8d82aa1843ea1209e0b",
+  "notes": "President data with mixed informats, SUBSTR/SCAN date splitting; infile replaced by 6 inline tab-delimited rows."
+}
