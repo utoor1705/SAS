@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_do_loops_quad_weather_interest",
+  "source_file": "Program12.sas",
+  "source_blob_sha": "b369bc7e5570038afcc8d50a42a658601b5e16f6",
+  "source_commit": "caf6ff76f160eba2f5abd8d82aa1843ea1209e0b",
+  "notes": "Question 5 data steps: quadratic DO loop, nested-DO Weather input, DO UNTIL doubling loop; PROC PRINT of double_money. ODS PDF/PROC DOCUMENT omitted."
+}

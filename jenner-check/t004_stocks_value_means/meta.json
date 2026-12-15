@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_stocks_value_means",
+  "source_file": "Program7.sas",
+  "source_blob_sha": "f4941d781a66796f58f50f2610c009ffc37b3172",
+  "source_commit": "caf6ff76f160eba2f5abd8d82aa1843ea1209e0b",
+  "notes": "Stock value DATA step, PROC PRINT NOOBS and PROC MEANS MEAN; infile replaced by 4 inline tab-delimited rows."
+}

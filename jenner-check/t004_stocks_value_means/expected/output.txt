@@ -1,0 +1,22 @@
+                                                  Table for Question1             07:22 Tuesday, December 15, 2026     1
+
+                                                                Num
+                                          Stock_                Of
+                                          Symbol     Price    Shares    Value
+
+                                           IBM       95.50      100      9550
+                                           MSFT     160.25      250     40063
+                                           AAPL     210.10       75     15758
+                                           KO        52.40      300     15720
+
+
+                                                       Mean Table                 07:22 Tuesday, December 15, 2026     2
+
+                                                  The MEANS Procedure
+
+                                              Variable               Mean
+                                              ---------------------------
+                                              Price           129.5625000
+                                              NumOfShares     181.2500000
+                                              ---------------------------
+

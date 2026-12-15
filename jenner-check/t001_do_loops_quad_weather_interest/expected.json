@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-15T07:23:08.946050Z",
+  "_captured_run_id": "r_7afe915f159f4af6896b325d43faeb01",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.QUAD has 101 observations and 2 variables.",
+    "NOTE: The data set WORK.WEATHER has 48 observations and 3 variables.",
+    "NOTE: The data set WORK.DOUBLE_MONEY has 19 observations and 3 variables.",
+    "NOTE: There were 19 observations read from the data set WORK.DOUBLE_MONEY."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

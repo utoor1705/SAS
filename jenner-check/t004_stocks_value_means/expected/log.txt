@@ -1,0 +1,38 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data Data_set;
+5           infile datalines dlm='09'x;      /*Tab-delimited file*/
+6           input Stock_Symbol $ Price NumOfShares;
+7           Value = round(Price*NumOfShares);                   /*I rounded the numbers*/
+8          datalines;
+13         ;
+14         run;
+
+NOTE: The data set WORK.DATA_SET has 4 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+15
+16         proc print data = Data_set NOOBS;
+17         title 'Table for Question1';                     /*Title put here*/
+18
+19         proc means data = Data_set MEAN;                /*Since only average number was required*/
+
+NOTE: There were 4 observations read from the data set WORK.DATA_SET.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20         title 'Mean Table' ;
+21         var Price NumOfShares ;
+22         run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

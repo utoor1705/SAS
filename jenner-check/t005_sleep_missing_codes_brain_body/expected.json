@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-15T07:23:08.956062Z",
+  "_captured_run_id": "r_7a66a2397b7f47f2b56e0211c2fa79c8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.STUDENTS has 4 observations and 12 variables.",
+    "NOTE: There were 4 observations read from the data set WORK.STUDENTS."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
